@@ -90,11 +90,14 @@ POST /api/financiamentos/simular
 ---
 
 ## 📁 Estrutura de Pacotes
+```
 com.financecar.api
  ┣ 📂 controller   → Define os endpoints da API
  ┣ 📂 model        → Entidades JPA (Cliente, Financiamento, Veículo)
  ┣ 📂 repository   → Interfaces de persistência
  ┗ 📂 service      → Lógica de cálculo e validação de financiamento
+```
+
 
 ---
 

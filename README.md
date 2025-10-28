@@ -76,16 +76,16 @@ POST /api/financiamentos/simular
 ---
 
 ## 🧭 Como Executar o Projeto
-# Clonar o repositório
-git clone https://github.com/pedrocaua/finance-car-api.git
+-> Clonar o repositório
+```git clone https://github.com/pedrocaua/finance-car-api.git```
 
-# Entrar na pasta
-cd finance-car-api
+-> Entrar na pasta
+```cd finance-car-api```
 
-# Configurar o banco de dados no arquivo application.properties
+-> Configurar o banco de dados no arquivo application.properties
 
-# Rodar via Maven
-mvn spring-boot:run
+-> Rodar via Maven
+```mvn spring-boot:run```
 
 ---
 
